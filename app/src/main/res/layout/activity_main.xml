@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#121212"
+    tools:context=".MainActivity">
+
+    <!-- Judul Aplikasi -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Psikotes Deret Angka"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Nomor Soal dan Skor -->
+    <TextView
+        android:id="@+id/tv_info"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Soal: 1/3 | Skor: 0"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Soal Deret Angka -->
+    <TextView
+        android:id="@+id/tv_soal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="2, 4, 6, 8, ..."
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Input Jawaban -->
+    <EditText
+        android:id="@+id/et_jawaban"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan angka selanjutnya"
+        android:textColorHint="#888888"
+        android:textColor="@android:color/white"
+        android:inputType="numberSigned"
+        android:textSize="18sp"
+        android:layout_marginBottom="24dp"
+        android:gravity="center"
+        android:backgroundTint="@android:color/white"/>
+
+    <!-- Tombol Cek -->
+    <Button
+        android:id="@+id/btn_cek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cek Jawaban"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Teks Status Benar/Salah -->
+    <TextView
+        android:id="@+id/tv_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+
+</LinearLayout>
